@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 9bcb063a3e507694dbdd1e4a8442f105
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - girlSingingAudioSource: {fileID: 5456028921632926179, guid: 232e6c6f81cf130498b0a20f970d0fdd, type: 3}
+  - rotationAudioSource: {fileID: 2730718244229719632, guid: 982ce6f2c575ffe499a7b923d7777413, type: 3}
+  - girlsinging: {fileID: 8300000, guid: b6c2307104c06e3459d5e404b4ee53c6, type: 3}
+  - rotateSoundClip: {fileID: 8300000, guid: aec078556c359484fb2568796bde2aeb, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
